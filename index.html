@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>This is a live JavaScript For Loop</h2>
+<p id="test"></p>
+<script>
+
+    var vegetables = ["Tomato", "Cucumber", "Lettuce",
+    "capsicum", "Bhindi", "Brinjal", "Carrot", "Potato", "Onion", "Garlic"];
+    var text = "";
+    var i;
+    for (i = 0; i < vegetables.length; i++) {
+    text += vegetables[i] + "<br>";
+    }
+    document.getElementById("test").innerHTML = text;
+</script>
+</body>
+</html>
